@@ -1,4 +1,3 @@
-___
 ### Vanilla Meta Categories
 
 |Value | Description |                              
