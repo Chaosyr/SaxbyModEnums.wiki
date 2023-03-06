@@ -639,7 +639,8 @@ the mod GUID is 'nevernamed.inscryption.sigils'
 
 *If a sigil from the mod is not in this list, ASSUME THAT IT IS BROKEN OR UNFINISHED, AND DO NOT USE IT.*
 
-Sigil Name|Power Level|Description|Notes
+|Sigil Name|Power Level|Description|Notes|
+|-|-|-|-|
 Copier|4|When the sigil bearer is killed by another card, a copy of the card that killed it is created in the player's hand.|Has unique interactions when killed by certain boss effects.
 Flighty|0|At the end of the turn, the sigil bearer will move to a random open space on the same side of the board.|
 Harbinger|1|While the sigil bearer is on the board, when another card on the player's side of the board dies, the sigil bearer will move to their empty spot.|
@@ -814,7 +815,8 @@ ___
 
 the mod GUID is 'nevernamed.inscryption.sigils'
 
-|Sigil Name|Power Level|Cost|Description|Notes
+|Sigil Name|Power Level|Cost|Description|Notes|
+|-|-|-|-|-|
 |Fetch|1|1|When activated, the sigil bearer will move in the direction the sigil is pointing.|
 |Remove|0|Free|When activated, the sigil bearer will die.|
 |Eternal Gallop|5|Free|When activated, the sigil bearer will move in the direction the sigil is pointing.|
@@ -835,7 +837,8 @@ the mod GUID is 'nevernamed.inscryption.sigils'
 
 *Special power or health stat icons which change in response to stimuli.*
 
-Name|Type|Description|Notes
+|Name|Type|Description|Notes|
+|-|-|-|-|
 Ant Plus Two|Power|Value represented is equal to the number of Ants on the same side of the board, plus two.|
 Health Damage|Power|Value represented is equal to the bearer's current Health.|
 Blood And Bone|Power|Value represented is equal to the opposing card's blood cost plus half the opposing card's bone cost.|
@@ -858,7 +861,8 @@ the mod GUID is 'nevernamed.inscryption.sigils'
 
 *Special powers which behave like sigils, but do not appear on the card and are not transferrable.*
 
-Name|Description|Notes
+|Name|Description|Notes|
+|-|-|-|
 InherentFecundity|When the bearer is played, an exact copy of the bearer will be created in the player's hand.|Does not decay like standard Kaycees Mod Fecundity.
 ContinualEvolution|At the beginning of each turn, the bearer will gain +1 power and health.|
 AbsorbOtherCards|While the bearer is on the board, any non-side-deck cards played on the same side of the board will be 'absorbed' into the bearer.The bearer will add the stats and sigils of any absorbed cards onto it's own.|
@@ -873,7 +877,8 @@ the mod GUID is 'nevernamed.inscryption.sigils'
 
 *Currently, there is only one unique tribe added by this mod.*
 
-Name|General concept
+|Name|General concept|
+|-|-|
 Arachnid|Spiders, Scorpions, Ticks, and many other eight-legged arthropods fall into the category of Arachnids.
 Crustaceans|Crabs, lobsters, isopods, even barnacles! At the end of the day, we all return to crab.
 Rodent|Mice, rats, beavers, and even squirrels. All of these peculiar little mammals fall under the order of Rodentia.
@@ -885,7 +890,8 @@ GUID IS 'nevernamed.inscryption.sigils' [Unsure if its needed Here]
 
 A list of properties which modders using this sigil pack may apply to their cards to grant them various special properties.
 
-Name|Effect
+|Name|Effect|
+|-|-|
 CustomDamDefinition|If set to a valid card ID, will override the definition of the Dams the card will spawn with the Dam Bearer sigil.
 CustomFactoryConduitDefinition|If set to a valid card ID, will override the definition of the L33pbots the card will spawn with the Factory Conduit sigil.
 CustomRabbitHoleDefinition|If set to a valid card ID, will override the definition of the Rabbits the card will spawn with the Rabbit Hole sigil.
