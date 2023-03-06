@@ -512,7 +512,6 @@ bitty45.inscryption.sigils
 |Pyrophobia (Power)|A card bearing this sigil may not recieve Power buffs from campsites.|
 |Pyrophobia (Health)|A card bearing this sigil may not recieve Health buffs from campsites.|
 |Foolhardy|A card bearing this sigil may not recieve modifications from any source.|
-|Mox Dependant|If a card bearing this sigil's owner controls no Mox cards, a card bearing this sigil perishes.|
 |Mox Phobic|If a card bearing this sigil's owner controls a Mox card, a card bearing this sigil perishes.|
 |**Strafe Sigils**|---|
 |Sticky|At the end of the owner's turn, a card bearing this sigil will move the opposing card and itself in the direction inscribed in the sigil.|
