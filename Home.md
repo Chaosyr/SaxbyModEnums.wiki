@@ -1146,6 +1146,7 @@ ___
 | GENERIC MOX | Like Mox, except that any color pays for it. | "GenericMoxCost": "true" |
 
 Note that Skulls, Bells, and OLD_BITS each support a cost of up to 13, and Mana supports a cost of up to 3 total.
+
 __
 ## Custom Currency Sigils
 | GUID | NAME | INFO |
