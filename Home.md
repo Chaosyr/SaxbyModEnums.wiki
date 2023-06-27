@@ -243,7 +243,7 @@ ___
   
 |Value | Description |                              
 |-|-|                                                                                                                                     
-|AddSnelkDecals | Unused |
+|AddSnelkDecals | Cycles through the Base Games Long Elk Decals. |
 |AlternatingBloodDecal | Renders card with blood decals |
 |AnimatedPortrait | Used for animated portraits |
 |DynamicPortrait | Renders the card's animated portrait (differently) |
@@ -258,6 +258,8 @@ ___
 |StaticGlitch | Renders the card with the static animation |
 |TerrainBackground | Renders the card with terrain border |
 |TerrainLayout | Renders card with terrain card layout |
+|RedEmission | Does the Ijiraq emission effect |
+|DefaultEmission | Emissions are on cards by default. |
 
 ___
 # All The Sigils
