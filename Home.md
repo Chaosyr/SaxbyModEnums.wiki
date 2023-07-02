@@ -559,6 +559,22 @@ Sigil Roll|Activate: Pay 4 Life to add a random sigil to a card bearing this sig
 Health Roll|Activate: Pay 1 Energy to set the health of a card bearing this sigil randomly between 1 and 3.
 
 ___
+## Bitty's Triggers
+
+- IOnStatSwap
+- IOnOtherStatSwap
+- IOnGemChange
+- IOnGemLoss
+- IOnGemGain
+- IOnThisDiscard
+- IOnOtherDiscard
+
+___
+## Bitty's Appearences
+
+- Undead "UndeadAppearance"
+
+___
 # Tribal Libary
 
 ___
@@ -1160,3 +1176,147 @@ ___
 | tvflabs.inscryption.CustomCurrency | Tap For Black Mana | Activate: If this card does not have the Tapped sigil, you gain 1 black mana and this card gains the Tapped sigil. |
 | tvflabs.inscryption.CustomCurrency | Tap For Green Mana | Activate: If this card does not have the Tapped sigil, you gain 1 green mana and this card gains the Tapped sigil. |
 | tvflabs.inscryption.CustomCurrency | Tap For Red Mana | Activate: If this card does not have the Tapped sigil, you gain 1 red mana and this card gains the Tapped sigil. |
+
+___
+# Star Craft Core
+
+___
+## Star Craft Sigils
+
+|Name|Description|
+|:-|:-|
+|Abduct|Whenever a card bearing this sigil is played, you may move any enemy creature to the nearest empty space.|
+|Armored|All attacks this creature receives are reduced by 1 damage.|
+|Assimilate|When a card bearing this Sigil kills another card it, the killer will Evolve.|
+|Blink|At the end of your turn, a card bearing this sigil can move to a targeted empty slot.|
+|Blood Bank|Whenever a card bearing this sigil is sacrificed to summon another card, the cost is reduced from this creature’s current health.|
+|Detector|As long as a card bearing this sigil is on the board, all Waterborne creatures are revealed and can be attacked as normal.|
+|Explode|When a card bearing this sigil attacks, the damage is also applied to the creatures adjacent to the target. This creature then perishes.|
+|Fish Hook|Whenever a card bearing this sigil is played, you may hook an opposing creature to your side of the board, if there is room.|
+|Healing|At the start of your turn the card bearing this sigil will heal adjacent cards by one health.|
+|Mend|When a card bearing this sigil is played, a targeted card can restore 1 health.|
+|Mineral Mining|When a card being this sigil is attacked, the attacker generates 1 bone.|
+|Regenerate|At the start of your turn, a creature bearing this sigil will heal one health.|
+|Ricochet|When a card bearing this sigil deals damage to a creature, it will also deal 1 flying damage.|
+|Splash Damage|Whenever a card bearing this sigil attacks, the damage will also apply to the creatures adjacent to the target.|
+|Stimpack|Activate this sigil to deal 1 damage to the card but gain 2 damage for a single turn|
+|Swarm|When an card adjacent to a card bearing this sigil attacks another card and survives, this card will also attack the same card.|
+|Trinket Within|When a card bearing this sigil perishes, a random item is given to you.|
+
+___
+## Star Craft Core Regions
+
+|Name|Tier|Main Tribes|Opponents|Encounters|
+|:-|:-|:-|:-|:-|
+|Auir|0|Bird|ProspectorBoss,AnglerBoss,TrapperTraderBoss,Abathur|BirdFlock,CoyotePack,WolfPack,PronghornJuggernaut,DireWolfJuggernaut,Protoss Dark Templar,Protoss Zealot Rush|
+|Char|1|Insect|ProspectorBoss,AnglerBoss,TrapperTraderBoss,Abathur|Skinks,AntSwarm,Submerge,Bees,Reptiles,AntsAndTurtles,Zerg Air,Drone Rush,Swarm Host snipe,Ultralisk Rush,Zergling Swarm|
+|MarSara|2|Canine|ProspectorBoss,AnglerBoss,TrapperTraderBoss,Abathur|Skinks,AntSwarm,Submerge,Bees,Reptiles,AntsAndTurtles,Terran Air,Terran Marine Drop,Terran Mech,Terran Reaper Rush,Terran Widow Mines|
+
+___
+# Sigil A Day Julienperge
+
+___
+## Sigils
+
+| GUID | NAME | DESCRIPTION |
+| - | - | - |
+| julianperge.inscryption.sigiladay | Excavator | When played, remove all Terrain cards on your side of the field. For each card removed, place a Squirrel in your hand. |
+| julianperge.inscryption.sigiladay | Nest | When [creature] is struck, you may select a card from a specific draw pile. |
+| julianperge.inscryption.sigiladay | Split | When [creature] is played, create a copy an open space on your side of the field. |
+| julianperge.inscryption.sigiladay | Flight Of The Valkyrie | When [creature] is played, fill all open slots on your side of the field with 1/1 Norse Warriors. |
+| julianperge.inscryption.sigiladay | Miasma | When [creature] dies, spawn a Greater Smoke in its place. |
+| julianperge.inscryption.sigiladay | Prospect | When [creature] damages another creature, that creature turns into a Golden Nugget. Gain 1 gold tooth upon destroying a Golden Nugget. |
+| julianperge.inscryption.sigiladay | Golden Nugget | When [creature] dies, gain 1 gold tooth. |
+| julianperge.inscryption.sigiladay | Belligerent | When [creature] dies, create a copy of itself with a cumulative -1 to Power and Health. Has no effect on cards with 1 Health. |
+| julianperge.inscryption.sigiladay | Evolve Randomly | A card bearing this sigil will grow into a random form after 1 turn on the board. |
+| julianperge.inscryption.sigiladay | Hermit | Similar to Submerge ability, but instead can only be played on Terrain/Pelt cards and hides under them. |
+
+Notes: In path_to_your_bepinex_install\BepInEx\config\, there will be a file called julianperge.inscryption.sigiladay.cfg. If you don't see this, run the game for the first time and it should create the default .cfg file.
+
+If no list is provided, a card at pure random is chosen.
+
+Please see [this example .cfg file](https://github.com/julian-perge/SigilADay/blob/main/Examples/julianperge.inscryption.sigiladay.cfg) for setting up random evolutions.
+
+In path_to_your_bepinex_install\BepInEx\config\, there will be a file called julianperge.inscryption.sigiladay.cfg. If you don't see this, run the game for the first time and it should create the default .cfg file.
+
+Please see [this example .cfg file](https://github.com/julian-perge/SigilADay/blob/main/Examples/julianperge.inscryption.sigiladay.cfg) for setting up the cards to tutor for.
+
+___
+# Bitty's Reigions 
+
+___
+## Bitty's Sigils
+
+|Name|Description|
+|:-:|:-|
+|Inflamed|When A card bearing this sigil is struck, discard the oldest card in your hand.|
+|Bellows|When A card bearing this sigil is struck, draw 1 card from your side deck with Fleeting.|
+|Hand Limit|At the end of each turn A card bearing this sigil is in your hand or on the board, discard your oldest card until you have 4 or less cards in your hand.|
+|Discard Shield|When A card bearing this sigil is played, all cards in your hand have Fleeting removed from them. When a card is drawn, Fleeting is removed from it.|
+|Blazing Deck|At the start of the owner's turn, A card bearing this sigil will draw 1 card from your deck with Fleeting.|
+|Anthill|When a card is discarded while A card bearing this sigil is on the board, create a Fire Ant in your hand.|
+|Egg Sacks|When A card bearing this sigil perishes by battle, Spiderlings are created on the owner's empty spaces.|
+|Many Legs|When A card bearing this sigil is struck, a Leg is created in its place and a card bearing this sigil moves to the right.|
+|Scuttler|At the start of battle, A card bearing this sigil will move in the direction inscribed in the sigil.|
+|Dark Growth|When A card bearing this sigil perishes, adjacent and opposing cards gain 1 power and lose 1 health.|
+|Doom Clock|At the end of each turn A card bearing this sigil counts down. If this sigil reaches 0, you lose.|
+|Create Terrain|When A card bearing this sigil is played, a random terrain is created on the opposing space.|
+|Muscle Milk|A card bearing this sigil may be played on other cards. When A card bearing this sigil is played on another card, it gains 1 power and loses 1 health.|
+|Summoning|When A card bearing this sigil is played, a random card of the same cost tier is summoned to the right.|
+
+___
+## Bitty's Special Abilities / Stats
+
+|GUID|Name|Description|
+|:-:|:-|:-|
+|Insect Swarm|The value represented with this sigil will be equal to the number of insects that the owner has on their side of the table.|
+
+___
+## Bitty's Card Appearences
+
+|Name|Description|
+|:-:|:-|
+|MagmaAppearance|Gives cards an orange, burnt look. Also makes the emission glow in a gradient between orange and yellow.|
+|MagmaGlowAppearance|Gives cards the emission glow of MagmaAppearance without the burnt card background. Used for terrain cards and such.|
+
+___
+## Bitty's Reigions
+
+|Name|Tier|Main Tribes|Encounters|
+|:-:|:-|:-|:-|
+|Magma_bitty|2|Reptile|Reptiles, Skinks, bit_TurtleRockJuggernaut, bit_FireSalmonRun, bit_DragonNest|
+
+___
+## Bitty's Extended Property's
+
+|Region|Number|Extended Property Example|Card Appearance Example|
+|:-:|:-|:-|:-|
+|Magma|1|.SetExtendedProperty("bitty_region", 1)|.AddAppearances(MagmaAppearance)|
+
+Notes: You can add your own region specific cards by adding the extended property "bitty_region" and setting it to the corresponding number. If you want it to look like the other region cards then you can also add the apperance.
+
+___
+# Shatteredscryption
+
+___
+## Shatteredscryption Sigils
+
+|Name|Description|
+|:-|:-|
+|Bonesplosion|A card bearing this sigil will explode on death, dealing 1 Damage to all adjacent Cards.|
+|Caustic|Any attack A card bearing this sigil performs will apply a Damage over time effect to the Card hit.|
+|Chain Pull|A card bearing this sigil will pull the closest oppenent Card in front of itself and cripple that card upon attacking.|
+|Crippled|A card bearing this sigil will only attack every second turn after it is played. If buffed, it will not skip turns, but is significantly weaker on the turn it would normally skip.|
+|Damage over time|A card bearing this sigil will take 1 Damage per turn until A card bearing this sigil perishes.|
+|Evasion|A card bearing this sigil will only take Damage 25 percent of the time.|
+|Exhaust|Activate:Pay 3 Energy for A card bearing this sigil to attack a card of your choosing, this only works if this Card is unopposed.|
+|Fly Swarm|Upon being attacked, A card bearing this sigil  will create a Fly Swarm on an open adjacent Slot.|
+|Goo-ey|A card bearing this sigil will only ever take 1 Damage.|
+|Necromancers Bond|A card bearing this sigil will die if there is no Necromancer on the Board.|
+|Necromancers Touch|A card bearing this sigil will upon being played summon 1 ShackleBones in your Hand.|
+|Shockwave|Every other turn while on the Board, A card bearing this sigil will cause a Shockwave, dealing 1 Damage to the opposing Card and any Cards adjacent to it.|
+|Spectral Touch|A card bearing this sigil will summon a Wraith in your Hand every second turn when it is on the Board.|
+|Thief|A card bearing this sigil will steal a Sigil from the opposing Card when attacking and run away after.|
+|Trap Setter|A card bearing this sigil will place 2 Poison Dart Traps on either side of itself upon being placed, it will also give you 1 Shocker or Smoke Bomb every turn, alternating.|
+|Vampiric Strike|A card bearing this sigil will gain 1 Health after dealing damage to any other Card.|
+|Vicious Thief|A card bearing this sigil will steal a Sigil from the opposing Card when attacking and Cripple that Card|
