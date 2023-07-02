@@ -1133,7 +1133,11 @@ __
 
 | GUID | NAME | INFO |
 | tvflabs.inscryption.CustomCurrency | Tap For White Mana | Activate: If this card does not have the Tapped sigil, you gain 1 white mana and this card gains the Tapped sigil. |
+
 | tvflabs.inscryption.CustomCurrency | Tap For Blue Mana | Activate: If this card does not have the Tapped sigil, you gain 1 blue mana and this card gains the Tapped sigil. |
+
 | tvflabs.inscryption.CustomCurrency | Tap For Black Mana | Activate: If this card does not have the Tapped sigil, you gain 1 black mana and this card gains the Tapped sigil. |
+
 | tvflabs.inscryption.CustomCurrency | Tap For Green Mana | Activate: If this card does not have the Tapped sigil, you gain 1 green mana and this card gains the Tapped sigil. |
+
 | tvflabs.inscryption.CustomCurrency | Tap For Red Mana | Activate: If this card does not have the Tapped sigil, you gain 1 red mana and this card gains the Tapped sigil. |
