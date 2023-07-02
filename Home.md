@@ -18,7 +18,7 @@ ___
 | Part3BuildACard | Allows the sigil to be chosen in the Build-A-Bot node in act 3. |
 | BountyHunter | Allows the sigil to appear on act 3 Bounty Hunter cards. |
 | GrimoraRulebook | Adds the sigil to the rulebook in Grimora’s part of Finale. |
-| Magnificus Rulebook | Adds the sigil to the rulebook in Magnificus’ part of Finale. |
+| MagnificusRulebook | Adds the sigil to the rulebook in Magnificus’ part of Finale. |
 
 ___
 ## Power Levels
