@@ -1267,7 +1267,7 @@ ___
 |PixelSparkleHeader|<img align="center" src="https://raw.githubusercontent.com/Nevernamed22/NevernamedsSigils/master/NevernamedsSigils/Resources/Appearances/sparkleheader_pixel.png">|Act 2|
 
 ___
-# Nevernamed's Extras
+## Nevernamed's Extras
 |Name|Appearance|Notes|
 |-|:-:|:-:|
 |HiddenStats||Prevents stats from rendering.|
