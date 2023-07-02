@@ -1117,6 +1117,7 @@ ___
 
 ___
 ## Custom Currency Costs
+
 | NAME | INFO | EXTENSION PROPERTY |
 | - | - | - |
 | SKULLS | You start a run with Skulls equal to your challenge points. You can't get them back, so spend them wisely. | "SkullsCost": "2" |
@@ -1129,6 +1130,7 @@ Note that Skulls, Bells, and OLD_BITS each support a cost of up to 13, and Mana 
 
 __
 ## Custom Currency Sigils
+
 | GUID | NAME | INFO |
 | tvflabs.inscryption.CustomCurrency | Tap For White Mana | Activate: If this card does not have the Tapped sigil, you gain 1 white mana and this card gains the Tapped sigil. |
 | tvflabs.inscryption.CustomCurrency | Tap For Blue Mana | Activate: If this card does not have the Tapped sigil, you gain 1 blue mana and this card gains the Tapped sigil. |
