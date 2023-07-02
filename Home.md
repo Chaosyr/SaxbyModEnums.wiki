@@ -1128,7 +1128,7 @@ ___
 
 Note that Skulls, Bells, and OLD_BITS each support a cost of up to 13, and Mana supports a cost of up to 3 total.
 
-__
+___
 ## Custom Currency Sigils
 
 | GUID | NAME | INFO |
