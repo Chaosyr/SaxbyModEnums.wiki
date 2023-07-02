@@ -268,6 +268,7 @@ ___
 | Midnight_Ascension | This is Leshy's area in KCM |
 | Pirateville | This is Royal's area |
 | Wetlands | This is Anglers Area |
+
 ___
 # All The Sigils
 
