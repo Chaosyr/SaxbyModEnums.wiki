@@ -509,6 +509,15 @@ GUID IS extraVoid.inscryption.LifeCost
 | “Die Roll” | Pay 3 life for the card bearing this sigil to gain between 0 and 6 increased in stats, distributed randomly |
 
 ___
+## Tooth Cost's
+
+| NAME | INFO | EXTENSION PROPERTY |
+| - | - | - |
+| Life | You must pay this cost by dealing damage to yourself on the scale. | "LifeCost": 2 |
+| Currency | You must pay this using you Foils/Teeth/Robobucks. | "MoneyCost": 2 |
+| Hybrid | You must pay this cost with either dealing damage to yourself on the scale or using you Foils/Teeth/Robobucks. | "LifeMoneyCost": "4" |
+
+___
 # Bittys Sigils
 
 ___
@@ -1510,3 +1519,60 @@ ___
 |Trap Setter|A card bearing this sigil will place 2 Poison Dart Traps on either side of itself upon being placed, it will also give you 1 Shocker or Smoke Bomb every turn, alternating.|
 |Vampiric Strike|A card bearing this sigil will gain 1 Health after dealing damage to any other Card.|
 |Vicious Thief|A card bearing this sigil will steal a Sigil from the opposing Card when attacking and Cripple that Card|
+
+___
+# Gareths Mod
+
+___
+## Gareths Mod Sigils
+
+| Name | Effect |
+| - | - |
+| Essence Steal | When a creature bearing this sigil kills another, it transforms into an exact copy of it. |
+| Tasty | When a card bearing this sigil dies, a random creature shows up to devour it. |
+| Allies | When a creature bearing this sigil dies, one of its old allies will temporarily join your hand to avenge it |
+| Standoffish | So long as a creature bearing this sigil is opposed by another, it gains 2 attack. |
+| Shove | When a creature bearing this sigil is played, it will move up to the space opposing it. Creatures that are in the way will be pushed in the same direction. Can't push things that are too heavy (like the Pack Mule and the Moon) |
+| Hungry | When a creature bearing this sigil is played choose another friendly creature to eat. The eaten creature will have its health and power added to the creature bearing this sigil. |
+| Flighty | After a creature bearing this sigil attacks the user chooses a space. The creature will move to that space. |
+
+___
+# PVZ Mod
+
+___
+## PVZ Cost's
+
+| NAME | INFO | EXTENSTION PROPERTY |
+| Sun | You start each battle with 3 sun, Gain 1 sun per round, Sun producing cards can, as implied by the name, produce more sun with their sigils. | "SunCost": "1" |
+
+___
+## PVZ Sigils
+
+| GUID | NAME | EFFECT |
+| - | - | - |
+|zepht.insxryption.ZephtPvZ|Spudow|When a card bearing this sigil gets defeated, it deals 3 damage to the opposing card.|
+|zepht.insxryption.ZephtPvZ|Sweet|At the end of the owner's turn, any card bearing this sigil will explode and deal 3 damage to the cards in the 3 enemy slots around it, then deal 1 damage to the cards in your adjacent slots.|
+|zepht.insxryption.ZephtPvZ|Spicy|At the end of the owner's turn, any card bearing this sigil will explode and deal 4 damage to not only the opposing card but also to the card on the opposing backline.|
+|zepht.insxryption.ZephtPvZ|DoomBringer|At the end of the owner's turn, any card bearing this sigil will explode and deal 4 damage to all of the opponent's cards, along with 1 damage to all of the owners cards, and then leave a crater where it stood.|
+|zepht.insxryption.ZephtPvZ|Scaredy|A card bearing this sigils loses 1 attack but gains 1 health when against an opposing card whose attack is greater than 0.|
+|zepht.insxryption.ZephtPvZ|Pierce|After attacking, a card bearing this sigil will also attack the card in the opposing queue, if there is one. It also bypasses the armored sigil.|
+|zepht.insxryption.ZephtPvZ|SporeSpreader|If a card bearing this sigil defeats another card, a copy of itself will be returned to your hand.|
+|zepht.insxryption.ZephtPvZ|SunMaker 1|At the end of the owner's turn, a card bearing this sigil will produce 1 sun.|
+|zepht.insxryption.ZephtPvZ|SunMaker 2|At the end of the owner's turn, a card bearing this sigil will produce 2 sun.|
+|zepht.insxryption.ZephtPvZ|SunMaker 3|At the end of the owner's turn, a card bearing this sigil will produce 3 sun.|
+|zepht.insxryption.ZephtPvZ|SunKill|When a card bearing this sigil defeats another card, the other card will drop 3 sun.|
+|zepht.insxryption.ZephtPvZ|AddStats|When a card bearing this sigil is played, its health, attack and other sigils will be added to every other card on your side of the board. Then this card will die.|
+|zepht.insxryption.ZephtPvZ|Armor Breaker|When a card bearing this sigil is played, it removes all defense sigils from all of the opposing cards.|
+|zepht.insxryption.ZephtPvZ|Hardheaded|When a card bearing this sigil is attacked, the damage taken will be reduced by 2. Then this sigil will be removed.|
+|zepht.insxryption.ZephtPvZ|Zombie Caller|When a card bearing this sigil is played, A zombie gets played on each empty adjacent space. A zombie is defined as: 1 Power 2 Health.|
+
+___
+## PVZ Tribes
+
+| GUID | NAME |
+| - | - |
+|zepht.insxryption.ZephtPvZ|PlantSun|
+|zepht.insxryption.ZephtPvZ|PlantAttack|
+|zepht.insxryption.ZephtPvZ|PlantDefend|
+|zepht.insxryption.ZephtPvZ|PlantSupport|
+|zepht.insxryption.ZephtPvZ|PlantBomb|
