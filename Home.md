@@ -925,7 +925,7 @@ ___
 |MagmaGlowAppearance|Gives cards the emission glow of MagmaAppearance without the burnt card background. Used for terrain cards and such.|
 
 ___
-## Bitty's Reigions
+## Bitty's Regions
 
 |Name|Tier|Main Tribes|Encounters|
 |:-:|:-|:-|:-|
