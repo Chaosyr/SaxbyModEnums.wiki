@@ -1543,6 +1543,7 @@ ___
 ## PVZ Cost's
 
 | NAME | INFO | EXTENSTION PROPERTY |
+| - | - | - |
 | Sun | You start each battle with 3 sun, Gain 1 sun per round, Sun producing cards can, as implied by the name, produce more sun with their sigils. | "SunCost": "1" |
 
 ___
