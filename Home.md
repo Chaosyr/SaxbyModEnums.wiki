@@ -1032,3 +1032,8 @@ ___
 |zepht.inscryption.ZephtPvZ|PlantDefend|
 |zepht.inscryption.ZephtPvZ|PlantSupport|
 |zepht.inscryption.ZephtPvZ|PlantBomb|
+
+___
+# Nevernameds Sigilarium
+
+Head Here: https://github.com/Nevernamed22/NevernamedsSigils/wiki
