@@ -1,4 +1,11 @@
 ___
+# Credits:
+
+Stoat: Almost all sections
+Bitty: Bitty's Sigils and Regions
+~~Amy: NN'S Sigilarium~~
+
+___
 # Vanilla
 
 ___
