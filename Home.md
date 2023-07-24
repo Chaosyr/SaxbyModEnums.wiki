@@ -7,6 +7,8 @@ Bitty: Bitty's Sigils and Regions
 
 ~~Amy: NN'S Sigilarium~~
 
+Whistlewind: Abnormal Sigils Section
+
 ___
 # Vanilla
 
