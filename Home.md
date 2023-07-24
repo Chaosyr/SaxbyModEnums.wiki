@@ -1007,3 +1007,108 @@ ___
 # Nevernameds Sigilarium
 
 Head Here: https://github.com/Nevernamed22/NevernamedsSigils/wiki
+
+___
+# Abnormal Sigils
+
+## Sigils
+
+|GUID|NAME|MODULAR|STACKABLE|POWERLEVEL|DESCRIPTION|
+|-|-|-|-|-|-|
+|whistlewind.inscryption.abnormalsigils|Punisher			|X	|X	|4	|When a card bearing this sigil is struck, the striker is killed.|
+|whistlewind.inscryption.abnormalsigils|Bloodfiend			|✓	|✓	|3	|When this card deals damage, it gains 1 Health.|
+|whistlewind.inscryption.abnormalsigils|Martyr				|✓	|✓	|1	|When a card bearing this sigil dies, all allied creatures gain 2 Health.|
+|whistlewind.inscryption.abnormalsigils|Aggravating		|X	|✓	|-3	|While this card is on the board, all opposing creatures gain 1 Power.|
+|whistlewind.inscryption.abnormalsigils|Team Leader		|X	|✓	|5	|While this card is on the board, all allied creatures gain 1 Power.|
+|whistlewind.inscryption.abnormalsigils|Idol				|X	|✓	|5	|While this card is on the board, all opposing creatures lose 1 Power.|
+|whistlewind.inscryption.abnormalsigils|Conductor			|X	|X	|3	|Affected cards gain Power equal to half this card's Power. Over the next 3 turns: affect adjacent -> allied -> all other cards and double the Power gained.|
+|whistlewind.inscryption.abnormalsigils|Woodcutter			|X	|X	|4	|When a creature moves into the space opposite this card, they take damage equal to this card's Power.|
+|whistlewind.inscryption.abnormalsigils|Frozen Heart		|X	|X	|-1	|When a card bearing this sigil dies, the killer gains 2 Health.|
+|whistlewind.inscryption.abnormalsigils|Ruler of Frost		|X	|X	|4	|Once per turn, pay 3 Bones to choose a space on the board. If the space is occupied by a killable card, transform it into a Frozen Heart. Otherwise create a Block of Ice.|
+|whistlewind.inscryption.abnormalsigils|Roots				|✓	|X	|3	|When this card is played, create Thorny Vines on adjacent empty spaces. A Thorny Vines is defined as: 0 Power, 1 Health, Sharp Quills.|
+|whistlewind.inscryption.abnormalsigils|Broodmother		|X	|X	|3	|When a card bearing this sigil is struck, create a Spiderling in your hand. A spiderling is defined as: 0 Power, 1 Health, Fledgling.|
+|whistlewind.inscryption.abnormalsigils|Cursed				|✓	|X	|0	|When a card bearing this sigil dies, the killer transforms into a copy of this card.|
+|whistlewind.inscryption.abnormalsigils|Healer				|X	|X	|2	|At the end of the owner's turn, they will choose one of their cards to heal by 2 Health.|
+|whistlewind.inscryption.abnormalsigils|Queen Nest			|X	|X	|4	|Whenever another card dies, create a Worker Bee in your hand. A Worker Bee is defined as: 1 Power, 1 Health.|
+|whistlewind.inscryption.abnormalsigils|Bitter Enemies		|✓	|✓	|1	|This card gains 1 Power for each other card on the board that also bears this sigil.|
+|whistlewind.inscryption.abnormalsigils|Courageous			|X	|X	|3	|Creatures adjacent to this card lose up to 2 Health. For each point of Heath lost, the affected creature gains 1 Power. This effect cannot kill cards.|
+|whistlewind.inscryption.abnormalsigils|Serpent's Nest		|✓	|X	|2	|When a card bearing this sigil is struck, the striker gains 1 Worms.|
+|whistlewind.inscryption.abnormalsigils|Assimilator		|X	|✓	|4	|When this card kills an opposing card, it gains 1 Power and 1 Health.|
+|whistlewind.inscryption.abnormalsigils|Group Healer		|X	|X	|4	|At the start of its owner's turn, this card will heal all allies that have taken damage by 1 Health.|
+|whistlewind.inscryption.abnormalsigils|Reflector			|✓	|X	|2	|When this card is struck, the striker is dealt damage equal to the striker's Power.|
+|whistlewind.inscryption.abnormalsigils|Flag Bearer		|X	|✓	|3	|While this card is on the board, adjacent creatures gain 2 Health.|
+|whistlewind.inscryption.abnormalsigils|Grinder			|X	|X	|3	|This card gains the stats of the creatures sacrificed to play it.|
+|whistlewind.inscryption.abnormalsigils|The Train			|X	|X	|5	|Three turns after this card is played, kill all creatures on the board. Creatures killed this way do not drop bones.|
+|whistlewind.inscryption.abnormalsigils|Scorching			|✓	|✓	|2	|The creature opposing this card takes 1 damage at the end of its owner's turn.|
+|whistlewind.inscryption.abnormalsigils|Regenerator		|✓	|✓	|3	|At the start of its owner's turn, this card heals adjacent cards by 1 Health.|
+|whistlewind.inscryption.abnormalsigils|Volatile			|X	|X	|0	|When this card dies, adjacent and opposing cards are dealt 10 damage.|
+|whistlewind.inscryption.abnormalsigils|Gift Giver			|X	|X	|3	|When a card bearing this sigil is played, create a random card in your hand.|
+|whistlewind.inscryption.abnormalsigils|Piercing			|✓	|X	|2	|Damage dealt by this card cannot be negated or reduced by sigils such as Armoured or Thick Skin. Deal 1 overkill damage when attacking a card.|
+|whistlewind.inscryption.abnormalsigils|Scrambler			|X	|X	|3	|When a card bearing this sigil is sacrificed, give its stats to the sacrificing card then scramble its new stats. Works with Spells.|
+|whistlewind.inscryption.abnormalsigils|Gardener			|X	|X	|4	|When an allied card is killed, create a Sapling in their place. A Sapling is defined as: 0 Power, 2 Health, Bone Digger.|
+|whistlewind.inscryption.abnormalsigils|Made of Slime		|X	|X	|4	|At the start of the owner's turn, this card transforms adjacent creatures with more than 1 Health into Slimes. A Slime is defined as: 1 Power, X - 1 Health, Made of Slime.|
+|whistlewind.inscryption.abnormalsigils|Protector			|X	|✓	|3	|Creatures adjacent to this card take 1 less damage when struck.|
+|whistlewind.inscryption.abnormalsigils|Alchemist			|X	|X	|3	|Pay 2 Energy to discard your current hand and draw cards equal to the amount you discarded.
+|whistlewind.inscryption.abnormalsigils|Nettle Clothes		|X	|X	|5	|When this card is played, fill all empty spaces on the owner's side of the board with random Brothers. This card gains sigils based on allied Brothers.|
+|whistlewind.inscryption.abnormalsigils|Sporogenic			|✓	|X	|2	|"Creatures adjacent to this card gain 1 Spores at the end of its owner's turn. This sigil activates before other sigils.|
+|whistlewind.inscryption.abnormalsigils|Witness			|X	|X	|1	|Pay 2 Bones to increase the selected creature's Health by 2 and their taken damage by 1. This effect stacks up to 3 times.|
+|whistlewind.inscryption.abnormalsigils|Corrector			|✓	|X	|2	|When a card bearing this sigil is drawn, randomly change its stats according to its play cost. Higher costs yields higher stat totals.|
+|whistlewind.inscryption.abnormalsigils|Thick Skin			|✓	|✓	|2	|Whenever a card bearing this sigil takes damage, reduce that damage by 1.|
+|whistlewind.inscryption.abnormalsigils|Opportunistic		|✓	|✓	|2	|A card bearing this sigil deals 1 additional damage to opposing cards that cannot attack this card during their own turn.|
+|whistlewind.inscryption.abnormalsigils|Persistent			|✓	|X	|2	|Attacks by this card cannot be avoided, redirected, or prevented by sigils like Repulsive or Waterborne. Deal 1 additional damage to cards bearing these sigils.|
+|whistlewind.inscryption.abnormalsigils|Copycat			|X	|X	|2	|This gains the sigils and stats of the first card to be played in the opposing space.|
+|whistlewind.inscryption.abnormalsigils|Neutered			|X	|X	|-3	|A card bearing this sigil has its Power reduced to 0. At the start of the owner's turn, remove this sigil.|
+|whistlewind.inscryption.abnormalsigils|Neutered Latch		|X	|X	|4	|Once per turn, pay [sigilcost:2 Bones] to choose a creature to gain the Neutered sigil, then increase this sigil's activation cost by 2 Bones.|
+|whistlewind.inscryption.abnormalsigils|Rightful Heir		|X	|X	|3	|Once per turn, pay [sigilcost:3 Bones] to transform a chosen creature into a Pumpkin, then increase this sigil's activation cost by 1 Bone until battle's end. A Pumpkin is defined as: 0 Power, 2 Health, Fledgling.|
+|whistlewind.inscryption.abnormalsigils|Greedy Healing		|✓	|X	|3	|At the end of its owner's turn, this card gains 2 Health. If 2 turns pass without this card taking damage, it will die.|
+|whistlewind.inscryption.abnormalsigils|False Throne		|X	|X	|4	|Once per turn, pay 2 Health to give Neutered to a chosen creature, then create a free, unaltered copy of it in your hand.|
+|whistlewind.inscryption.abnormalsigils|Return to Nihil	|X	|X	|5	|At the end of the owner's turn, deal damage to all other cards on the board equal to this card's Power.|
+|whistlewind.inscryption.abnormalsigils|Follow the Leader	|X	|X	|2	|At the end of its owner's turn, this card moves in the sigil's direction, looping around the owner's side of the board. Allied creatures towards this card in the sigil's direction as far as possible.|
+|whistlewind.inscryption.abnormalsigils|Barreler			|✓	|X	|1	|At the end of the owner's turn, this card moves in the sigil's direction to the end of the board, moving any cards in the way.|
+|whistlewind.inscryption.abnormalsigils|Cycler				|✓	|X	|1	|At the end of the owner's turn, this card moves in the sigil's direction, looping around the owner's side of the board.|
+
+## Tribes
+
+|GUID|NAME|
+|-|-|
+|whistlewind.inscryption.abnormalsigils|Anthropoid|
+|whistlewind.inscryption.abnormalsigils|Botanic|
+|whistlewind.inscryption.abnormalsigils|Divine|
+|whistlewind.inscryption.abnormalsigils|Fae|
+|whistlewind.inscryption.abnormalsigils|Mechanial|
+
+## Traits
+
+|GUID|NAME|DESCRIPTION|
+|-|-|-|
+|whistlewind.inscryption.abnormalsigils|Boneless|This card will not drop bones when killed|
+|whistlewind.inscryption.abnormalsigils|SwanBrother|This card will give its first sigil to cards bearing Nettle Clothes|
+|whistlewind.inscryption.abnormalsigils|NakedSerpent|This card is immune to Sporogenic ability|
+|whistlewind.inscryption.abnormalsigils|SporeFriend|This card is immune to Serpent Nest ability|
+|whistlewind.inscryption.abnormalsigils|ImmunetoInstaDeath|This card is immune to insta-kill abilities Touch of Death and Punisher|
+
+## Meta Categories
+
+|GUID|NAME|DESCRIPTION|
+|-|-|-|
+|whistlewind.inscryption.abnormalsigils|CannotGiveSigils|This card cannot be sacrificed for card merging|
+|whistlewind.inscryption.abnormalsigils|CannotGainSigils|This card cannot be a host for card merging|
+|whistlewind.inscryption.abnormalsigils|CannotBoostStats|This card cannot be used at the campfire|
+|whistlewind.inscryption.abnormalsigils|CannotCopyCard|This card cannot be painted by Goobert|
+
+## Appearance Behaviors
+
+|GUID|NAME|DESCRIPTION|
+|-|-|-|
+|whistlewind.inscryption.abnormalsigils|AlternateBattlePortrait|This card will switch to its alternate portrait during card battles (works in Act 2 if an alternate pixel portrait exists)|
+|whistlewind.inscryption.abnormalsigils|ForcedEmission|This card's emission is always on|
+|whistlewind.inscryption.abnormalsigils|ForcedWhiteEmission|This card's emission is always on and lit using white light|
+
+## Status Effects
+
+This mod uses a custom type of abilities known as status effects. These are special abilities that use a dummy ability's icon to display and keep track of the status's count. This mod has 2 status effects: Worms and Spores (see below), and cards will show up to 5 at a time, based on their priority and count.
+
+This system is highly obtuse and experimental so changes in how they work are near-guaranteed to happen in the future; I don't recommend creating them yourself at this juncture, but if you want to you can use the StatusEffect() method to create one.
+
+* Worms - At the start of the owner's turn, this card gains 1 Worms. At 5+ Worms, attack allied creatures instead with a chance to give 1 Worms to struck cards.
+* Spores - At the start of its owner's turn, this card takes damage equal to its Spores. Upon dying, create a Spore Mold Creature with stats equal to its Spores.
