@@ -1,14 +1,11 @@
 # Credits
-
 * Sire - Putting together the original Vanilla card list.
-
 ---
 
 # Vanilla
 
----
-
 ## Vanilla Cards
+---
 
 | In Game Name        | In Code Name              |
 | ------------------- | ------------------------- |
