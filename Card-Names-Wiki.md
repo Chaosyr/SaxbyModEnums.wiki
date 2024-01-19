@@ -6,9 +6,9 @@ ___
 
 ___
 
-# Vanilla
-
 ## Vanilla Cards
+
+___
 
 | In Game Name        | In Code Name              |
 | ------------------- | ------------------------- |
