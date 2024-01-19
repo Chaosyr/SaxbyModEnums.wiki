@@ -8,8 +8,6 @@ ___
 
 # Vanilla
 
-___
-
 ## Vanilla Cards
 
 | In Game Name        | In Code Name              |
