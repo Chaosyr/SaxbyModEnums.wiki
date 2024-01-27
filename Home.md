@@ -12,7 +12,7 @@ Whistlewind: Abnormal Sigils Section
 
 VoidSlime, Lily & Anthony: All the Sigils  [Art Stuff](https://docs.google.com/document/d/1e2LQD6_JKarEfCn7G3ujQlQDEO2motQSgWDm7Oy6Lpk/edit)
 
-Switch to [Card Names Page](https://github.com/SaxbyMod/SabyModEnums/wiki/CardNames/)
+Switch to [Card Names Page](https://github.com/SaxbyMod/SabyModEnums/wiki/Card-Names-Wiki)
 
 ---
 
