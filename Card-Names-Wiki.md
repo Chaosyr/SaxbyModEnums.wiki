@@ -137,6 +137,7 @@ ___
 | HealerConduit             | Heal Conduit        |
 | Hodag                     | Hodag               |
 | Hrokkall                  | Hrokkall            |
+| Hydra                     | Hydra               |
 | Ijiraq                    | Ijiraq              |
 | Ijiraq_UnlockScreen       | Mole Man?           |
 | Insectodrone              | Insectodrone        |
