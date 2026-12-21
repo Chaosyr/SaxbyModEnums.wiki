@@ -6,11 +6,13 @@ Stoat: Almost all sections
 
 Bitty: Bitty's Sigils and Regions
 
-Amy: NN'S Sigilarium
+Nevernamed: NN'S Sigilarium
 
 Whistlewind: Abnormal Sigils Section
 
 VoidSlime, Lily & Anthony: All the Sigils  [Art Stuff](https://docs.google.com/document/d/1e2LQD6_JKarEfCn7G3ujQlQDEO2motQSgWDm7Oy6Lpk/edit)
+
+Gyarouu: Sauria Sigils and Cards
 
 Switch to [Card Names Page](https://github.com/SaxbyMod/SabyModEnums/wiki/Card-Names-Wiki)
 
@@ -1709,3 +1711,15 @@ Head Here: https://inscryptionmodding.wiki.gg/wiki/Nevernameds_Sigilarium
 | -------------------------------------- | ------ | ------------------------------------------------------------------------------------------------------------------------------------------------------ |
 | whistlewind.inscryption.abnormalsigils | Worms  | At the start of the owner's turn, this card gains 1 Worms. At 5+ Worms, attack allied creatures instead with a chance to give 1 Worms to struck cards. |
 | whistlewind.inscryption.abnormalsigils | Spores | At the start of its owner's turn, this card takes damage equal to its Spores. Upon dying, create a Spore Mold Creature with stats equal to its Spores. |
+
+---
+
+# Sauria Sigils
+
+Head here: https://inscryptionmodding.wiki.gg/wiki/Sauria_Sigils/Sigils
+
+---
+
+# Sauria Cards
+
+Head here: https://inscryptionmodding.wiki.gg/wiki/Sauria_Cards/Sigils
